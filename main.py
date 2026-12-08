@@ -1,4 +1,4 @@
-"""Viral AI joke: it finishes sentences, then snacks."""
+"""Viral AI joke entry: it finishes sentences, then snacks."""
 
 import os
 from pathlib import Path
